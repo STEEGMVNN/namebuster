@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="img" aria-label="namebuster: from a website to a username list">
+  <rect width="960" height="260" rx="14" fill="#10151c"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="48" y="112" font-size="58" font-weight="700" fill="#f2f5f8">namebuster</text>
+    <text x="48" y="150" font-size="19" fill="#9fb0c0">From a website to a username list</text>
+    <text x="48" y="206" font-size="17" fill="#ffb454">$ <tspan fill="#f2f5f8">namebuster corp.htb -o users.txt</tspan></text>
+    <line x1="560" y1="44" x2="560" y2="216" stroke="#2a3644" stroke-width="2"/>
+    <text x="596" y="66" font-size="15" fill="#9fb0c0">/about.html</text>
+    <text x="596" y="94" font-size="20" font-weight="700" fill="#ffb454">Laura Bennett</text>
+    <text x="620" y="126" font-size="17" fill="#f2f5f8">lbennett</text>
+    <text x="620" y="150" font-size="17" fill="#f2f5f8">laura.bennett</text>
+    <text x="620" y="174" font-size="17" fill="#d3dce5">l.bennett</text>
+    <text x="620" y="198" font-size="17" fill="#9fb0c0">laurab ...</text>
+    <path d="M604 104v90M604 120h10M604 144h10M604 168h10M604 192h10" stroke="#4a5b6d" stroke-width="2" fill="none"/>
+  </g>
+</svg>
