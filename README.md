@@ -35,6 +35,14 @@ Names come from visible text, `alt` and `title` attributes, HTML comments, `auth
 
 ## Install
 
+With Go 1.24 or newer:
+
+```bash
+go install github.com/STEEGMVNN/namebuster@main
+```
+
+The binary lands in `~/go/bin`, so make sure that folder is in your `PATH`. Or build it from source:
+
 ```bash
 git clone https://github.com/STEEGMVNN/namebuster
 cd namebuster
